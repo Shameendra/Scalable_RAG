@@ -275,5 +275,3 @@ locust -f tests/locustfile.py --host=http://localhost:8000
 MIT License
 
 ---
-
-**Built to demonstrate production DevOps/MLOps skills** 🚀
